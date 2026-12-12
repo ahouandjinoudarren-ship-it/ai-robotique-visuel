@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101513">
+  <meta name="description" content="Imaginez, concevez et visualisez vos projets robotiques avec une IA dédiée aux architectures, schémas, images et vidéos jusqu’à 30 minutes.">
+  <title>ROBOGEN — Le studio IA de la robotique</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#accueil" aria-label="ROBOGEN, accueil">
+      <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+      <span>ROBOGEN<span class="brand-dot">.</span></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu">
+      <span></span><span></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+      <a href="#capacites">Capacités</a>
+      <a href="#parcours">Comment ça marche</a>
+      <a class="nav-cta" href="#studio">Découvrir le studio <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="accueil">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> LE STUDIO IA POUR LA ROBOTIQUE</p>
+        <h1>De l’idée au <span>robot.</span><br>De l’image au mouvement.</h1>
+        <p class="hero-description">Imaginez votre prochain projet robotique. Concevez son architecture, explorez ses schémas et donnez-lui vie en images ou en vidéo.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#studio">Explorer le studio <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#parcours">Voir comment ça marche <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-proof" aria-label="Deux domaines, un studio IA">
+          <div class="proof-item"><span class="proof-number">01</span><span>Architecture<br>robotique</span></div>
+          <span class="proof-divider" aria-hidden="true"></span>
+          <div class="proof-item"><span class="proof-number">02</span><span>Création visuelle<br>image & vidéo</span></div>
+        </div>
+      </div>
+
+      <div class="studio-card" id="studio" data-mode="architecture">
+        <div class="card-topline"><span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="studio-label">ESPACE DE CONCEPTION</span><span class="live-indicator"><i></i> STUDIO IA</span></div>
+        <div class="studio-heading"><div><p class="mini-eyebrow">VOTRE PROJET, À VOTRE FAÇON</p><h2>Par où commencer ?</h2></div><span class="spark-icon" aria-hidden="true">✳</span></div>
+        <div class="mode-tabs" role="tablist" aria-label="Choisir un domaine">
+          <button type="button" role="tab" id="tab-architecture" aria-selected="true" aria-controls="studio-preview" data-mode="architecture"><span aria-hidden="true">⌘</span> Architecture</button>
+          <button type="button" role="tab" id="tab-image" aria-selected="false" aria-controls="studio-preview" data-mode="image" tabindex="-1"><span aria-hidden="true">◈</span> Image</button>
+          <button type="button" role="tab" id="tab-video" aria-selected="false" aria-controls="studio-preview" data-mode="video" tabindex="-1"><span aria-hidden="true">▷</span> Vidéo</button>
+        </div>
+        <div class="preview" id="studio-preview" role="tabpanel" aria-labelledby="tab-architecture" aria-live="polite">
+          <div class="preview-scene" aria-hidden="true">
+            <div class="scene-grid"></div>
+            <svg class="robot-illustration" viewBox="0 0 500 310" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path class="circuit" d="M42 246h86m-86 0v-32h42m330-90h-62v31h-36m62 91h-78v-23h-35M94 61h49v24h32m204-45v33h-44v23"/>
+              <circle class="circuit-node" cx="42" cy="246" r="4"/><circle class="circuit-node" cx="404" cy="36" r="4"/><circle class="circuit-node" cx="414" cy="247" r="4"/>
+              <path class="robot-shadow" d="M159 236h169l-15 25H174l-15-25Z"/>
+              <path class="robot-base" d="M184 227h116v13H184z"/><path class="robot-part" d="m210 216 7-76c1-13 12-23 25-23h2c14 0 25 11 25 25v45h-19v-40a7 7 0 0 0-7-7h-1a7 7 0 0 0-7 7l-6 69h-19Z"/>
+              <circle class="robot-joint" cx="235" cy="214" r="15"/><circle class="robot-joint" cx="252" cy="114" r="12"/>
+              <path class="robot-arm" d="m256 108 48-38 12 16-48 38-12-16Z"/><circle class="robot-joint" cx="308" cy="77" r="11"/>
+              <path class="robot-arm" d="m316 72 35-24 10 14-35 24-10-14Z"/><path class="robot-grip" d="m352 46 12-8 9 13-12 8m-7-12 2-17 8-5 3 19m6 11 15 8 1 9-18-4"/>
+              <path class="detail-line" d="M189 236h107M228 183h13M244 120l7-1M313 77l6 1"/>
+              <rect class="component" x="65" y="69" width="56" height="38" rx="5"/><path class="component-lines" d="M76 81h34M76 89h22M76 97h28"/>
+              <rect class="component" x="371" y="163" width="62" height="43" rx="5"/><circle class="component-lines" cx="384" cy="177" r="3"/><path class="component-lines" d="M394 177h27m-27 9h27m-27 9h18"/>
+              <path class="wire" d="M121 88h38v39h25m127-51h34v91h26m-50 37h-24v22h-20"/>
+            </svg>
+            <span class="scene-tag tag-top">BRAS ROBOTISÉ <i>01</i></span><span class="scene-tag tag-bottom">APERÇU CONCEPTUEL <i>↗</i></span>
+            <span class="play-button" aria-hidden="true">▷</span>
+          </div>
+          <div class="preview-copy"><span class="preview-kicker">MODE ARCHITECTURE</span><h3 id="preview-title">Dessinez le système, pas à pas.</h3><p id="preview-description">Explorez les composants, les connexions et la structure de votre idée robotique.</p></div>
+        </div>
+        <div class="card-footer"><span><i class="footer-dot"></i> De l’idée au concept</span><span>ROBOGEN STUDIO <b>·</b> 01</span></div>
+      </div>
+      <div class="hero-glow" aria-hidden="true"></div>
+    </section>
+
+    <section class="capabilities section-wrap" id="capacites">
+      <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-line"></span> UN SEUL ESPACE, DEUX EXPERTISES</p><h2>Votre imagination.<br><span>Notre terrain de jeu.</span></h2></div><p class="section-intro">Passez de la réflexion technique à la création visuelle, sans perdre le fil de votre projet.</p></div>
+      <div class="capability-grid">
+        <article class="capability-card architecture-card">
+          <div class="capability-top"><span class="card-index">01 / CONCEVOIR</span><span class="capability-icon" aria-hidden="true">⌘</span></div>
+          <h3>Architecture<br>& schémas robotiques</h3>
+          <p>Structurez une idée en systèmes, composants et connexions. Donnez forme à votre architecture robotique, du concept à la vue d’ensemble.</p>
+          <a href="#studio" class="card-link">Explorer l’architecture <span aria-hidden="true">↗</span></a>
+          <div class="mini-diagram" aria-hidden="true"><span class="diagram-node node-a">CAPTEURS</span><span class="diagram-node node-b">CONTRÔLE</span><span class="diagram-node node-c">ACTIONNEURS</span><i class="diagram-wire wire-a"></i><i class="diagram-wire wire-b"></i><i class="diagram-pulse"></i></div>
+        </article>
+        <article class="capability-card visual-card">
+          <div class="capability-top"><span class="card-index">02 / VISUALISER</span><span class="capability-icon" aria-hidden="true">◈</span></div>
+          <h3>Images & vidéos<br>qui donnent vie</h3>
+          <p>Transformez vos descriptions en images de concept et en séquences vidéo. Imaginez des vidéos pouvant aller jusqu’à environ 30 minutes.</p>
+          <a href="#studio" class="card-link">Explorer la création visuelle <span aria-hidden="true">↗</span></a>
+          <div class="visual-art" aria-hidden="true"><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><div class="art-core"><span>R</span></div><span class="art-caption">IDEA → IMAGE → MOTION</span><span class="art-spark spark-one">✳</span><span class="art-spark spark-two">✳</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="process-section" id="parcours">
+      <div class="section-wrap process-inner">
+        <div class="section-heading process-heading"><div><p class="eyebrow"><span class="eyebrow-line"></span> UN PARCOURS SIMPLE</p><h2>Votre projet commence<br><span>par une conversation.</span></h2></div><p class="section-intro">Décrivez ce que vous avez en tête. Faites évoluer l’idée à votre rythme.</p></div>
+        <div class="steps-grid">
+          <article class="step"><span class="step-number">01</span><span class="step-icon" aria-hidden="true">✳</span><h3>Décrivez votre idée</h3><p>Parlez de votre projet robotique ou du visuel que vous souhaitez imaginer.</p></article>
+          <article class="step"><span class="step-number">02</span><span class="step-icon" aria-hidden="true">⌘</span><h3>Choisissez votre direction</h3><p>Explorez une architecture, créez une image ou imaginez une séquence vidéo.</p></article>
+          <article class="step"><span class="step-number">03</span><span class="step-icon" aria-hidden="true">↗</span><h3>Affinez le résultat</h3><p>Faites évoluer votre concept et donnez progressivement corps à votre vision.</p></article>
+        </div>
+        <div class="bottom-cta"><div><p class="mini-eyebrow">LA SUITE S’ÉCRIT AVEC VOUS</p><h2>Prêt à donner forme<br>à votre prochaine idée ?</h2></div><a class="button button-primary" href="#accueil">Commencer à explorer <span aria-hidden="true">↑</span></a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-wrap"><a class="brand footer-brand" href="#accueil"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span>ROBOGEN<span class="brand-dot">.</span></span></a><p>Un studio IA pour les idées qui prennent forme.</p><span>© 2026 ROBOGEN</span></footer>
+</body>
+</html>
