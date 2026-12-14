@@ -1,0 +1,28 @@
+[hidden] { display: none !important; }
+.architecture-panel { margin-top: 18px; padding: 18px; border: 1px solid rgba(99,168,255,.2); border-radius: 5px; background: rgba(8,14,24,.58); }
+.architecture-panel-heading, .architecture-result-topline, .form-meta { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.prototype-badge { color: #b6c8df; font: 8px var(--mono); letter-spacing: .08em; }
+.architecture-panel h3, .architecture-result h3 { margin: 8px 0; font-size: 15px; letter-spacing: -.025em; }
+.architecture-intro { margin: 0 0 15px; color: #9eaaa0; font-size: 10px; line-height: 1.7; }
+.architecture-form label { display: block; margin-bottom: 7px; color: #dce6f4; font-size: 10px; font-weight: 700; }
+.architecture-form textarea { display: block; width: 100%; min-height: 82px; padding: 10px 11px; resize: vertical; border: 1px solid rgba(215,228,255,.16); border-radius: 4px; outline: none; background: #0b111c; color: var(--text); font: 11px/1.65 var(--sans); }
+.architecture-form textarea::placeholder { color: #6d7b91; }
+.architecture-form textarea:focus-visible { border-color: var(--accent); box-shadow: 0 0 0 2px rgba(99,168,255,.14); }
+.form-meta { margin: 6px 0 12px; color: #78879b; font: 8px var(--mono); }
+.architecture-submit { min-height: 40px; width: 100%; border: 0; cursor: pointer; }
+.architecture-status { min-height: 16px; margin: 8px 0 0; color: #a9cfff; font-size: 9px; line-height: 1.6; }
+.architecture-result { margin-top: 15px; padding-top: 15px; border-top: 1px solid var(--line); }
+.architecture-result h3 { margin: 9px 0 12px; }
+.architecture-output { display: grid; gap: 8px; }
+.architecture-output-section { padding: 11px 12px; border: 1px solid rgba(215,228,255,.09); border-radius: 4px; background: rgba(255,255,255,.018); }
+.architecture-output-section h4 { margin: 0 0 5px; color: #c9e0ff; font-size: 10px; }
+.architecture-output-section p, .architecture-output-section li { color: #a3aec0; font-size: 9px; line-height: 1.65; }
+.architecture-output-section p { margin: 0 0 5px; overflow-wrap: anywhere; }
+.architecture-output-section p:last-child { margin-bottom: 0; }
+.architecture-output-section ul { margin: 0; padding-left: 16px; }
+.architecture-output-section li + li { margin-top: 4px; }
+.architecture-disclaimer { margin: 11px 0; color: #9eaaa0; font-size: 9px; line-height: 1.7; }
+.button-secondary { min-height: 36px; padding: 0 12px; border: 1px solid rgba(215,228,255,.18); background: transparent; color: var(--text); cursor: pointer; font-size: 9px; }
+.button-secondary:hover { border-color: var(--accent); }
+.architecture-panel :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (max-width: 600px) { .architecture-panel { margin-top: 13px; padding: 13px; } .architecture-panel h3, .architecture-result h3 { font-size: 14px; } .architecture-output-section { padding: 10px; } }
